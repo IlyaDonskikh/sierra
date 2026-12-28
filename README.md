@@ -1,0 +1,19 @@
+# Sierra · Radio Rebelde
+
+[Play Sierra](https://ilyadonskikh.github.io/sierra_frontend/)
+
+A short 3D action game for mobile and desktop. Cross the river as Felix Rios, capture the radio station and broadcast a message to the rebels.
+
+| Action | Mobile | Keyboard and mouse |
+| --- | --- | --- |
+| Move | Left stick | WASD or arrow keys |
+| Fire or punch | Hold the red button | Hold Space |
+| Aim manually | Drag from the fire button | Click a target |
+| Dodge | Double arrow | Shift |
+| Interact | Context button | E |
+| Switch weapon | Tap the weapon icon | Q, or 0 for fists |
+| Reload | Tap the ammo count | R |
+| Mission | Clipboard | M |
+| Pause | Pause button | Esc |
+
+The game needs a browser with WebGL 2. To play offline, download `index.html` and open it in your browser.
